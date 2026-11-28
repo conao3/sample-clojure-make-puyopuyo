@@ -38,6 +38,10 @@ make repl-cljs
 
 Open your browser to `http://localhost:9500` to see the application.
 
+<img src="images/game.png" width="575" alt="section02 in the browser: the Puyo Puyo stage filled with pieces, with a debug panel on the left">
+
+The screenshot shows section02 with its built-in sample board. It contains SEGA images, which are distributed under `SEGA_License.txt`.
+
 ### Testing
 
 ```bash
@@ -77,6 +81,6 @@ The tutorial progresses through the following stages:
 
 ## License
 
-Images in the `sega-img` folder are distributed under `SEGA_License.txt`. See https://edu.monaca.io/puyo for details.
+Images in the `sega-img` folder, including where they appear in the screenshot in `images`, are distributed under `SEGA_License.txt`. See https://edu.monaca.io/puyo for details.
 
 All other files are licensed under Apache-2.0. See [LICENSE](LICENSE) for details.
