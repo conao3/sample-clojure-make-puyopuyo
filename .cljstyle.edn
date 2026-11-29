@@ -1,5 +1,5 @@
 {:files
- {:ignore #{"target"}}
+ {:ignore #{"dist" "target"}}
 
  :rules
  {:indentation {:list-indent 1
